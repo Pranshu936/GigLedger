@@ -396,54 +396,5 @@ When an invoice is **un-paid** (reverted to Sent), **both** auto-posted transact
 <img width="3441" height="1356" alt="Screenshot from 2026-05-26 10-25-58" src="https://github.com/user-attachments/assets/c078d230-d2c5-4a60-9d39-c97a09f88ca1" />
 <img width="3441" height="1356" alt="Screenshot from 2026-05-26 10-25-52" src="https://github.com/user-attachments/assets/dcfdb946-c8da-4119-b49c-cb9fd532c447" />
 
-## 🎯 Roadmap
 
-- [x] ~~**Smart Dashboard** — Hero cards, charts, Quick Add~~
-- [x] ~~**Transaction management** — CRUD, filters, export~~
-- [x] ~~**Quarterly Tax Estimator** — Per-quarter breakdown~~
-- [x] ~~**Invoice generator** — Create, send, mark as paid~~
-- [x] ~~**Client management** — Full CRM with stats~~
-- [x] ~~**Project tracking** — Hours, rates, deadlines~~
-- [x] ~~**Savings goals** — Visual progress tracking~~
-- [x] ~~**Recurring transactions** — Auto-generate monthly/weekly~~
-- [x] ~~**Reports & Analytics** — Yearly financial reports~~
-- [x] ~~**Dark mode** — Because freelancers work at night~~
-- [x] ~~**Color themes** — 5 accent color options~~
-- [x] ~~**Auto tax reserve** — Invoice payments auto-set-aside tax~~
-- [ ] **Bank integration** — Auto-import via Plaid or Open Banking
-- [ ] **Multi-currency conversion** — Real-time exchange rates
-- [ ] **Receipt upload** — Attach receipts to transactions
-- [ ] **Time tracking** — Built-in timer with project integration
-- [ ] **Mobile app** — React Native companion
-- [ ] **Multi-user / Team** — Shared workspaces for small studios
-- [ ] **Email invoicing** — Send invoices directly from the app
-- [ ] **Payment reminders** — Auto-notify overdue clients
 
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
----
-
-## Contact
-FOr any help support contact me on Telegram @cyberoxide, Instagram @coding_memz, WhatsApp +44 7598 820751
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-<div align="center">
-
-**Built for freelancers, by a freelancer.**
-
-⭐ Star this repo if it helped you!
-
-</div>
